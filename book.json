@@ -1,0 +1,20 @@
+{
+    "theme": "special",
+    "plugins": [
+        "sql-table",
+        "api",
+        "highlight",
+        "copyright",
+        "copy-code",
+        "comment",
+        "image-zoom",
+        "flow"
+    ],
+    "pluginsConfig": {
+        "api": {
+            "default": {
+                "security": {}
+            }
+        }
+    }
+}

@@ -12,7 +12,7 @@
 > 
 *****
 
-# 2、添加redis服务密码，设置密码一般提供给远程登录，不建议设置。
+# 2、添加redis服务密码。
 在redis配置文件中找到下面一行
 `# requirepass foobared`
 将#去掉 ，将foobared改为你需要的密码

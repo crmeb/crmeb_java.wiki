@@ -7,12 +7,23 @@
         "copy-code",
         "comment",
         "image-zoom",
-        "flow"
+        "flow",
+        "ad"
     ],
     "pluginsConfig": {
         "api": {
             "default": {
                 "security": {}
+            }
+        },
+        "ad": {
+            "beforeArticleBody": {
+                "image": "http://crmeb.com/uploads/attach/2020/08/20200828/af73d89b6151cb1154351450d2540339.jpeg",
+                "url": "http://www.crmeb.com/web/index/product.html"
+            },
+            "afterArticleBody": {
+                "image": "http://bbs.crmeb.net/data/attachment/portal/201905/11/100445y04n0xrfynyamayy.jpg",
+                "url": "https://promotion.aliyun.com/ntms/yunparter/invite.html?userCode=dligum2z"
             }
         }
     }

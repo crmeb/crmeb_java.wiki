@@ -8,7 +8,7 @@
 *****
 ## swagger地址
 自己部署站点接口地址：域名/swagger-ui.html#
-本地启动Java Api项目接口地址：[http://localhost:8080/swagger-ui.html#](http://localhost:8080/swagger-ui.html#)8080为配置文件里配置的 server/port
+本地启动Java Api项目接口地址：[http://localhost:8080/doc.html#](http://localhost:8080/doc.html#)8080为配置文件里配置的 server/port
 *****
 
 # **修改swagger密码！** # **修改swagger密码！** # **修改swagger密码！**

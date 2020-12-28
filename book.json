@@ -18,13 +18,37 @@
         },
         "ad": {
             "beforeArticleBody": {
-                "image": "http://crmeb.com/uploads/attach/2020/08/20200828/af73d89b6151cb1154351450d2540339.jpeg",
-                "url": "http://www.crmeb.com/web/index/product.html"
+                "image": "http://bbs.crmeb.net/data/attachment/common/cf/115855dhhg73l3bkr6jjhg.jpg",
+                "url": "https://gitee.com/ZhongBangKeJi/crmeb_java"
             },
             "afterArticleBody": {
                 "image": "http://bbs.crmeb.net/data/attachment/portal/201905/11/100445y04n0xrfynyamayy.jpg",
                 "url": "https://promotion.aliyun.com/ntms/yunparter/invite.html?userCode=dligum2z"
             }
+        },
+        "theme-default": {
+            "show_nav": true,
+            "logo": {
+                "image": "https://crmeb.com/_nuxt/img/crmeb.636aac4.png",
+                "url": "http://www.crmeb.com"
+            },
+            "navs": [
+                {
+                    "title": "官网",
+                    "url": "http://www.crmeb.com",
+                    "target": true
+                },
+                {
+                    "title": "论坛",
+                    "url": "http://bbs.crmeb.net",
+                    "target": true
+                },
+                {
+                    "title": "文档",
+                    "url": "http://help.crmeb.net",
+                    "target": true
+                }
+            ]
         }
     }
 }

@@ -1,6 +1,7 @@
 ## 1、redis配置文件所在位置
 
-![![](https://box.kancloud.cn/5676c30b6adfbb965f336243b7aaaaa7_1886x744.png)](images/screenshot_1597890455554.png)
+![](https://box.kancloud.cn/5676c30b6adfbb965f336243b7aaaaa7_1886x744.png)
+![](../images/screenshot_1597890455554.png)
 
 > 重要：修改redis配置需要保存然后重启redis，配置修改错误可能导致redis重启失败甚至系统无法使用或者服务器无法使用，不建议修改redis配置文件，不懂或者不会请勿修改请勿执行第五步以及之后的操作
 > 

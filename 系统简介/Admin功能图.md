@@ -1,1 +1,1 @@
-![](images/Admin管理端.png)
+![](../images/Admin管理端.png)
